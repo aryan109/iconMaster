@@ -168,6 +168,15 @@
 - Updated generate_tech_impact_widget_backgrounds.py with composite_hero_battle_axe_logo() to crop, INTER_AREA downscale, sharpen, and seamlessly luminance-blend the exact 1024x1024 Tech Impact hero battle-axe 'T' logo (output/themes/tech_impact/branding/04_tech_impact_hero_axe_1024x1024.png) into 01_tech_impact_cosmic_fire_metal_458x196.png at top_y=14, target_h=46, with aligned cyan/amber hairlines (y=36) and clean clearance above live metric numbers (dividers y=62..156).
 - Regenerated Variant 1 (458x196), 2x Hi-DPI (916x392), simulated live preview, and mirrored outputs under output/themes/Tech Impact/widget_backgrounds/, updated Variant 1's card metadata in output/index.html, and visually inspected all regenerated outputs.
 
+## Tech Impact System Multimedia Rotary Dial Icons (BTN-14 & BTN-15)
+- Created generate_tech_impact_multimedia_icons.py using the blank Tech Impact keycap bezel from output/themes/tech_impact/backgrounds_and_chassis/02_tech_impact_modular_template.png and 4x-supersampled (744x744 master) dual-tone electric sky-blue to golden-amber neon outlines.
+- Generated 2 clean, simple Tech Impact multimedia dial icons:
+  - 14_btn_media_mute_tracks.png (BTN-14): Press Mute (speaker + X) over Rotate Previous/Next Track (|< and >|).
+  - 15_btn_media_playpause_volume.png (BTN-15): Press Play/Pause (play triangle + pause bars) over Rotate Volume Down/Up (- speaker +).
+- Exported 186x186 standard keycaps, 372x372 2x Hi-DPI keycaps, square_deck_format (_sq186/_sq372), transparent 32-bit RGBA glyphs, and dark_slate previews into output/themes/tech_impact/ and mirrored into output/themes/Tech Impact/.
+- Added BTN-14 and BTN-15 cards into Theme 3 (#theme-tech) of output/index.html, visually verified all generated renders, and audited HTML links and dimensions.
+
+
 
 
 
